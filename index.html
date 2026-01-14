@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eyuel Endale — Portfolio</title>
+    <meta name="description" content="Eyuel Endale — UI/UX Designer & Front-End Developer creating interactive, story-driven experiences." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div id="cursor">
+        <div class="cursor-core"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero" class="section full">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-content">
+            <h1 class="headline">Hi, I’m <span class="accent">Eyuel Endale</span></h1>
+            <p class="subtext">UI/UX Designer & Front-End Developer creating interactive, story-driven experiences</p>
+            <button class="btn cta" data-magnetic>
+                <span>Hire Me</span>
+            </button>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <span>Scroll</span>
+            <div class="mouse"><div class="wheel"></div></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <p class="lead reveal">
+                I design and build immersive, cinematic interfaces that tell a story. My approach blends UX strategy, motion design, and interactive front-end engineering to craft experiences that feel alive, meaningful, and intuitive.
+            </p>
+            <p class="body reveal">
+                From concept to polish, I obsess over clarity, flow, and emotion—using animation to guide, depth to ground, and interaction to delight. I believe products are journeys, and every detail along the path matters.
+            </p>
+        </div>
+    </section>
+
+    <!-- Work Experience: Cinematic Scenes -->
+    <section id="experience" class="section">
+        <!-- Experience Overlays: Path, Avatar, Particles -->
+        <canvas id="xp-canvas" aria-hidden="true"></canvas>
+        <svg id="xp-path" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+                <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#c99a5b" stop-opacity="0.0"/>
+                    <stop offset="40%" stop-color="#c99a5b" stop-opacity="0.6"/>
+                    <stop offset="60%" stop-color="#c99a5b" stop-opacity="0.6"/>
+                    <stop offset="100%" stop-color="#c99a5b" stop-opacity="0.0"/>
+                </linearGradient>
+            </defs>
+            <path id="xp-curve" d="M20 360 C 220 260, 280 200, 420 240 S 720 300, 980 60" fill="none" stroke="url(#glow)" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+        <div id="xp-avatar" aria-hidden="true">
+            <div class="spark"></div>
+            <div class="dot"></div>
+        </div>
+
+        <div class="scene intro" data-scene>
+            <div class="scene-content">
+                <h2 class="scene-title">My Work Experience</h2>
+                <p class="scene-sub">Scroll to journey through cinematic scenes</p>
+            </div>
+        </div>
+        <div class="scene ambalay" data-scene>
+            <div class="layers" aria-hidden="true">
+                <div class="layer bg"></div>
+                <div class="layer mid"></div>
+                <div class="layer fg"></div>
+            </div>
+            <div class="scene-content">
+                <h3 class="company">Ambalay Maps</h3>
+                <p class="role">UI/UX Designer</p>
+                <ul class="bullets">
+                    <li>Designed map-first interfaces with clarity and hierarchy</li>
+                    <li>Built interactive prototypes to validate navigation and layers</li>
+                    <li>Learned to balance data density with usability</li>
+                </ul>
+                <div class="visuals">
+                    <div class="visual-card" data-tilt>
+                        <div class="visual mock map"></div>
+                        <span class="cap">Mapping UI mockup</span>
+                    </div>
+                    <div class="visual-card" data-tilt>
+                        <div class="visual mock panel"></div>
+                        <span class="cap">Layer controls</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scene abdi" data-scene>
+            <div class="layers" aria-hidden="true">
+                <div class="layer bg"></div>
+                <div class="layer mid"></div>
+                <div class="layer fg"></div>
+            </div>
+            <div class="scene-content">
+                <h3 class="company">Abdi Electrical & Electro-mechanical Enterprise</h3>
+                <p class="role">UI/UX Designer + Front-End Developer</p>
+                <ul class="bullets">
+                    <li>Shipped responsive dashboards and data visualizations</li>
+                    <li>Bridged design and code with component libraries</li>
+                    <li>Learned systems thinking and performance-first UI</li>
+                </ul>
+                <div class="visuals">
+                    <div class="visual-card" data-tilt>
+                        <div class="visual mock dashboard"></div>
+                        <span class="cap">Metrics dashboard</span>
+                    </div>
+                    <div class="visual-card" data-tilt>
+                        <div class="visual mock components"></div>
+                        <span class="cap">Component library</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scene wedfit" data-scene>
+            <div class="layers" aria-hidden="true">
+                <div class="layer bg"></div>
+                <div class="layer mid"></div>
+                <div class="layer fg"></div>
+            </div>
+            <div class="scene-content">
+                <h3 class="company">WEDfit</h3>
+                <p class="role">UI/UX Designer</p>
+                <ul class="bullets">
+                    <li>Crafted a bold, dark-themed platform</li>
+                    <li>Focused on motion to communicate state and intent</li>
+                    <li>Learned design tokens and scalable theming</li>
+                </ul>
+                <div class="visuals">
+                    <div class="visual-card" data-tilt>
+                        <div class="visual mock dark-panels"></div>
+                        <span class="cap">Dark UI panels</span>
+                    </div>
+                    <div class="visual-card" data-tilt>
+                        <div class="visual mock flows"></div>
+                        <span class="cap">Animated flows</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scene wego" data-scene>
+            <div class="layers" aria-hidden="true">
+                <div class="layer bg"></div>
+                <div class="layer mid"></div>
+                <div class="layer fg"></div>
+            </div>
+            <div class="scene-content">
+                <h3 class="company">WeGo Market</h3>
+                <p class="role">UI/UX Designer</p>
+                <ul class="bullets">
+                    <li>Designed conversion-focused landing pages</li>
+                    <li>Built interactive marketing visuals and micro-animations</li>
+                    <li>Learned storytelling for product-market fit</li>
+                </ul>
+                <div class="visuals">
+                    <div class="visual-card" data-tilt>
+                        <div class="visual mock hero"></div>
+                        <span class="cap">Landing hero</span>
+                    </div>
+                    <div class="visual-card" data-tilt>
+                        <div class="visual mock cards"></div>
+                        <span class="cap">Marketing cards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scene finale" data-scene>
+            <div class="scene-content">
+                <h3 class="company">The Road Continues…</h3>
+                <p class="role">Let’s build something unforgettable.</p>
+                <button class="btn cta" data-magnetic>
+                    <span>Hire Me</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <canvas id="projects-canvas" aria-hidden="true"></canvas>
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card reveal" data-tilt data-project="1" data-title="Ambalay Maps" data-tagline="Designing map-first experiences" data-tags="UI/UX,Prototyping,Maps" data-live="https://example.com/ambalay" data-figma="https://www.figma.com/file/EXAMPLE1">
+                    <div class="card-inner">
+                        <div class="num" aria-hidden="true">01</div>
+                        <div class="thumb"></div>
+                        <div class="overlay">
+                            <h3 class="p-title">Ambalay Maps</h3>
+                            <p class="p-tagline">Designing map-first experiences</p>
+                            <div class="tags">
+                                <span>UI/UX</span><span>Prototyping</span><span>Maps</span>
+                            </div>
+                        </div>
+                        <div class="shine" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-tilt data-project="2" data-title="Abdi Enterprise" data-tagline="Data-rich dashboards and components" data-tags="UI/UX,Frontend,Dashboards" data-live="https://example.com/abdi" data-figma="https://www.figma.com/file/EXAMPLE2">
+                    <div class="card-inner">
+                        <div class="num" aria-hidden="true">02</div>
+                        <div class="thumb"></div>
+                        <div class="overlay">
+                            <h3 class="p-title">Abdi Enterprise</h3>
+                            <p class="p-tagline">Data-rich dashboards and components</p>
+                            <div class="tags">
+                                <span>UI/UX</span><span>Frontend</span><span>Dashboards</span>
+                            </div>
+                        </div>
+                        <div class="shine" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-tilt data-project="3" data-title="WEDfit" data-tagline="Bold dark UI platform" data-tags="UI/UX,Design System,Motion" data-live="https://example.com/wedfit" data-figma="https://www.figma.com/file/EXAMPLE3">
+                    <div class="card-inner">
+                        <div class="num" aria-hidden="true">03</div>
+                        <div class="thumb"></div>
+                        <div class="overlay">
+                            <h3 class="p-title">WEDfit</h3>
+                            <p class="p-tagline">Bold dark UI platform</p>
+                            <div class="tags">
+                                <span>UI/UX</span><span>Design System</span><span>Motion</span>
+                            </div>
+                        </div>
+                        <div class="shine" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-tilt data-project="4" data-title="WeGo Market" data-tagline="Conversion-focused landing experience" data-tags="UI/UX,Marketing,Animation" data-live="https://example.com/wego" data-figma="https://www.figma.com/file/EXAMPLE4">
+                    <div class="card-inner">
+                        <div class="num" aria-hidden="true">04</div>
+                        <div class="thumb"></div>
+                        <div class="overlay">
+                            <h3 class="p-title">WeGo Market</h3>
+                            <p class="p-tagline">Conversion-focused landing experience</p>
+                            <div class="tags">
+                                <span>UI/UX</span><span>Marketing</span><span>Animation</span>
+                            </div>
+                        </div>
+                        <div class="shine" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-tilt data-project="5" data-title="Portfolio Engine" data-tagline="Cinematic interactions and 3D" data-tags="Frontend,Animations,UX" data-live="https://example.com/engine" data-figma="https://www.figma.com/file/EXAMPLE5">
+                    <div class="card-inner">
+                        <div class="num" aria-hidden="true">05</div>
+                        <div class="thumb"></div>
+                        <div class="overlay">
+                            <h3 class="p-title">Portfolio Engine</h3>
+                            <p class="p-tagline">Cinematic interactions and 3D</p>
+                            <div class="tags">
+                                <span>Frontend</span><span>Animations</span><span>UX</span>
+                            </div>
+                        </div>
+                        <div class="shine" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-tilt data-project="6" data-title="Design System" data-tagline="Tokens, components, motion" data-tags="Design System,Components,Guidelines" data-live="https://example.com/design-system" data-figma="https://www.figma.com/file/EXAMPLE6">
+                    <div class="card-inner">
+                        <div class="num" aria-hidden="true">06</div>
+                        <div class="thumb"></div>
+                        <div class="overlay">
+                            <h3 class="p-title">Design System</h3>
+                            <p class="p-tagline">Tokens, components, motion</p>
+                            <div class="tags">
+                                <span>Design System</span><span>Components</span><span>Guidelines</span>
+                            </div>
+                        </div>
+                        <div class="shine" aria-hidden="true"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal -->
+        <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="false">
+            <div class="modal-backdrop" data-close></div>
+            <div class="modal-content" role="document">
+                <div class="modal-header">
+                    <h3 class="modal-title">Project Title</h3>
+                    <button class="modal-close" data-close aria-label="Close">×</button>
+                </div>
+                <div class="modal-body">
+                    <section class="modal-hero">
+                        <img class="modal-hero-img" alt="Project hero" />
+                        <div class="modal-hero-text">
+                            <h3 class="modal-hero-title"></h3>
+                            <p class="modal-hero-tagline"></p>
+                        </div>
+                    </section>
+
+                    <section class="modal-sections">
+                        <div class="section-block">
+                            <h4>Project Story</h4>
+                            <p class="modal-desc"></p>
+                        </div>
+                        <div class="section-grid">
+                            <div class="section-block">
+                                <h4>Your Role</h4>
+                                <p class="modal-role"></p>
+                            </div>
+                            <div class="section-block">
+                                <h4>What I Learned</h4>
+                                <p class="modal-learned"></p>
+                            </div>
+                        </div>
+                        <div class="section-block">
+                            <h4>Tech Stack</h4>
+                            <div class="modal-tools"></div>
+                        </div>
+                    </section>
+
+                    <section class="modal-gallery">
+                        <div class="modal-carousel">
+                            <button class="nav prev" aria-label="Previous">‹</button>
+                            <div class="slides"></div>
+                            <button class="nav next" aria-label="Next">›</button>
+                        </div>
+                    </section>
+
+                    <section class="modal-actions">
+                        <div class="modal-ctas">
+                            <button class="btn glow big" data-action="explore-modal" data-magnetic><span>Explore Design</span></button>
+                            <button class="btn glow big" data-action="launch-modal" data-magnetic><span>Launch Live Site</span></button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="tech" class="section">
+        <div class="container">
+            <h2 class="section-title">Tech Stack</h2>
+            <div class="tech-grid">
+                <div class="tech" data-magnetic>Figma</div>
+                <div class="tech" data-magnetic>HTML</div>
+                <div class="tech" data-magnetic>CSS</div>
+                <div class="tech" data-magnetic>JavaScript</div>
+                <div class="tech" data-magnetic>GSAP</div>
+                <div class="tech" data-magnetic>Three.js</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <form id="contact-form" class="contact-form" novalidate>
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" required />
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required />
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn cta" data-magnetic><span>Hire Me</span></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="section footer">
+        <div class="container">
+            <div class="socials">
+                <a href="https://github.com/" target="_blank" rel="noreferrer noopener" class="social" aria-label="GitHub" data-magnetic>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.162 19.492c.5.092.682-.217.682-.483 0-.237-.008-.866-.013-1.7-2.776.603-3.362-1.34-3.362-1.34-.454-1.153-1.11-1.461-1.11-1.461-.907-.62.069-.607.069-.607 1.004.07 1.532 1.032 1.532 1.032.892 1.528 2.341 1.087 2.91.832.091-.647.35-1.087.636-1.338-2.217-.252-4.551-1.108-4.551-4.935 0-1.09.39-1.984 1.03-2.682-.103-.253-.447-1.27.098-2.646 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0 1 12 6.844c.85.004 1.706.115 2.505.337 1.909-1.294 2.748-1.025 2.748-1.025.546 1.376.202 2.393.099 2.646.64.698 1.028 1.592 1.028 2.682 0 3.837-2.337 4.68-4.561 4.928.359.31.678.922.678 1.859 0 1.34-.012 2.419-.012 2.749 0 .268.18.58.688.481A10.001 10.001 0 0 0 12 2Z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer noopener" class="social" aria-label="LinkedIn" data-magnetic>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.983 3.5C4.983 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.983 2.12 4.983 3.5zM.5 8h4V24h-4V8zm7 0h3.837v2.186h.054c.534-1.012 1.84-2.08 3.789-2.08 4.055 0 4.804 2.667 4.804 6.137V24h-4v-7.111c0-1.697-.03-3.879-2.366-3.879-2.37 0-2.734 1.852-2.734 3.763V24h-4V8z"/></svg>
+                </a>
+                <a href="https://www.behance.net/" target="_blank" rel="noreferrer noopener" class="social" aria-label="Behance" data-magnetic>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7h-6V5h6v2zM9.5 11.6c.9-.3 1.5-1 1.5-2.2C11 7.7 9.9 7 8.2 7H2v10h6.4c2.3 0 3.6-1.1 3.6-3 0-1.3-.7-2.1-1.5-2.4zM5.2 9.3h2.6c.8 0 1.3.3 1.3 1 0 .7-.5 1-1.3 1H5.2V9.3zm2.8 6H5.2v-2.3h2.9c.9 0 1.5.3 1.5 1.1 0 .8-.6 1.2-1.6 1.2zM24 14.2c0-2.3-1.4-4.4-4.4-4.4-3.1 0-4.7 2.1-4.7 4.8 0 2.7 1.7 4.6 5 4.6 2.1 0 3.6-.5 4.1-.7l-.4-2c-.6.2-1.3.4-2.7.4-1.1 0-2.3-.4-2.5-1.8H24c.1-.2.1-.6.1-.9zM17 13c.1-1.1.9-1.8 1.9-1.8 1.2 0 1.7.7 1.8 1.8H17z"/></svg>
+                </a>
+                <a href="https://dribbble.com/" target="_blank" rel="noreferrer noopener" class="social" aria-label="Dribbble" data-magnetic>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.478 2 12.002 2 17.525 6.477 22 12 22s10-4.475 10-9.998C22 6.478 17.523 2 12 2zm6.803 5.94a7.92 7.92 0 0 1 1.65 4.9c-1.355-.283-3.04-.41-4.847-.247-.124-.304-.248-.603-.388-.906-.382-.84-.83-1.66-1.33-2.46 2.228-.923 3.98-1.287 4.915-1.287zM12 3.9c2.038 0 3.9.77 5.304 2.03-.823.177-2.76.68-4.955 1.564A22.62 22.62 0 0 0 9.7 4.23 8.07 8.07 0 0 1 12 3.9zM8.41 5.14a21.1 21.1 0 0 1 2.547 3.18c-3.21.96-6.274.986-6.64.983A8.11 8.11 0 0 1 8.41 5.14zM3.9 12.002c0-.095.004-.19.007-.285.33.007 3.864.02 7.37-.998.21.345.41.698.592 1.06.186.372.35.748.506 1.126-3.39 1.005-5.22 3.753-5.883 4.86A8.07 8.07 0 0 1 3.9 12.002zM12 20.1a8.07 8.07 0 0 1-4.25-1.218c.534-1.02 2.3-3.95 5.873-5.032.665 1.791 1.15 3.702 1.43 5.69A8.022 8.022 0 0 1 12 20.1zm4.842-1.535c-.248-1.666-.68-3.28-1.277-4.792 1.62-.127 3.046.01 4.062.202A8.09 8.09 0 0 1 16.842 18.565z"/></svg>
+                </a>
+            </div>
+            <p class="copyright">© <span id="year"></span> Eyuel Endale. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
